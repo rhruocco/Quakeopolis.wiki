@@ -3,7 +3,7 @@ https://youtu.be/cA9qmc4b8kQ
 ## (based on Grid 4)
 1. How many Quake units tall and wide is your player? - 14
 2. How many Quake units for your narrowest path you want to use? - 19
-3. How wide is the standard path? - 55
+3. How wide is the standard path? - 55 (14.5 based on Grid 16)   
 4. How wide are doorways? - 33
 5. What is the height and width of standard cover? - 38 x 19 
 6. How tall is a standard jump up? - 7
