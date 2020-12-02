@@ -15,5 +15,5 @@ https://youtu.be/cA9qmc4b8kQ
 11. How tall are ceilings in a basic hallway / room? - 20
 12. How tall are ceilings in a confined hallway / small room? - 9   
 ## (based on Grid 32)  
-13 How long is a short hallway / small room? - 22
+13 How long is a short hallway / small room? - 22  
 14. How long is a long hallway / big room? - 14
