@@ -11,7 +11,7 @@ https://youtu.be/cA9qmc4b8kQ
 8. How far is a difficult jump forward (used sparingly or never) - 50
 9. How tall is your stair step height? - 1
 10. What is the max angle of a ramp you want to use? - ~45
-\s\s(based on  Grid 16)
+\(based on  Grid 16)
 11. How tall are ceilings in a basic hallway / room? - 20
 12. How tall are ceilings in a confined hallway / small room? - 9
 (based on Grid 32)
